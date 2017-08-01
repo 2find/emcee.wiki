@@ -1,1 +1,1 @@
-Welcome to the emcee wiki!
+Ressources: [wiki/Resources](https://github.com/mcees/emcee/wiki/Resources)
